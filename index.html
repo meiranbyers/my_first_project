@@ -30,14 +30,38 @@ input,textarea{width:100%;padding:.6rem;font:inherit;background:var(--bg);color:
 :focus-visible{outline:3px solid var(--stamp);outline-offset:2px}
 footer{font-size:.95rem;color:var(--soft);border-top:1px solid var(--line);margin-top:4rem}
 @media(max-width:36rem){dl div{grid-template-columns:1fr;gap:.3rem}}
+header{display:flex;gap:.4rem;flex-wrap:wrap;border-bottom:3px double var(--ink);max-width:66rem}
+main{max-width:66rem}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;padding:2rem 0}
+.hero h1{margin-top:0}
+.file{position:relative;background:var(--card);border:1px solid var(--line);padding:1.5rem 1.5rem 5.5rem;box-shadow:-10px 10px 0 var(--line);transform:rotate(1deg)}
+.file h3{border-bottom:2px solid var(--ink);padding-bottom:.6rem}
+.file ul{list-style:none;padding:0}
+.file li{border-bottom:1px dashed var(--line);padding:.55rem 0;margin:0}
+.file li::before{content:"✓";color:var(--stamp);font-weight:700;margin-inline-end:.7rem}
+.stamp{position:absolute;left:1.2rem;bottom:1rem;border:4px double var(--stamp);color:var(--stamp);border-radius:50%;width:5.5rem;height:5.5rem;display:grid;place-items:center;font:800 1.4rem "Frank Ruhl Libre",David,serif;transform:rotate(-14deg)}
+h2{border-bottom:1px solid var(--line);padding-bottom:.5rem}
+dl{border-top:0}
+dl div{transition:background .2s;padding-inline:.8rem}
+dl div:hover{background:var(--card)}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1.2rem;counter-reset:s}
+ol li{counter-increment:s;border-top:3px solid var(--stamp);padding-top:.7rem;margin:0}
+ol li::before{content:counter(s);display:block;font:800 2rem "Frank Ruhl Libre",David,serif;color:var(--stamp)}
+@media(max-width:48rem){.hero{grid-template-columns:1fr;gap:2rem}}
 </style>
 </head>
 <body>
 <header><span class="name">מירן צוק</span>, שירותי משרד ורישום במקרקעין</header>
 <main>
+<section class="hero"><div>
 <h1>המשרד שלך חותם עסקאות. אני מלווה את התיק עד הרישום.</h1>
 <p>שירותי משרד למשרדי עורכי דין העוסקים במקרקעין: טאבו, חברות משכנות, אישורי מס וצוואות, בהנחיית עורך הדין המטפל.</p>
 <a class="btn" href="#contact">לשיחת היכרות</a>
+</div>
+<aside class="file" aria-label="המחשה של מעקב אחר תיק"><h3>תיק עסקה, להמחשה</h3>
+<ul><li>ריכוז מסמכים</li><li>אישורי מס</li><li>העברת זכויות בחברה משכנת</li><li>הגשה לטאבו</li></ul>
+<span class="stamp">נרשם</span></aside>
+</section>
 
 <h2>במה אני מטפלת</h2>
 <dl>
