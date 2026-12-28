@@ -7,40 +7,36 @@
 <meta name="claude:search" content="דף עסקי בעברית של מירן צוק, שירותי משרד ורישום למשרדי עורכי דין בתחום המקרקעין. מציג טאבו, חברות משכנות, אישורי מס וצוואות, ודרכי פנייה.">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fffbea;--card:#fff;--ink:#000;--yellow:#ffd83d;--blue:#b8d8ff;--pink:#ffb3c7;--green:#b9f27c;--edge:3px solid #000;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--ink:#10203f;--accent:#3346c9;--glass:rgba(255,255,255,.58);--edge:1px solid rgba(255,255,255,.85);--shadow:0 12px 36px rgba(31,45,110,.18),inset 0 1px 0 #fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:400 1.12rem/1.6 Rubik,Arial,sans-serif}
+body{color:var(--ink);font:400 1.12rem/1.65 Rubik,Arial,sans-serif;background:#dfe7ff;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 12% 18%,#8fb4ff 0,transparent 42%),radial-gradient(circle at 88% 30%,#d9a8ff 0,transparent 40%),radial-gradient(circle at 30% 85%,#8fe3d6 0,transparent 45%),radial-gradient(circle at 80% 90%,#ffc2d4 0,transparent 38%),#dfe7ff}
 main,header,footer{max-width:66rem;margin:auto;padding:1.5rem}
-header{border-bottom:var(--edge)}
-h1,h2,h3,dt{font-weight:900;line-height:1.15}
-h1{font-size:clamp(2.3rem,6vw,4rem);margin-bottom:1rem}
-h2{display:inline-block;font-size:1.8rem;margin:4rem 0 1.5rem;padding:.3rem 1rem;background:var(--yellow);border:var(--edge);box-shadow:-5px 5px 0 #000}
+h1,h2,h3,dt{font-weight:700;line-height:1.2}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);margin-bottom:1rem}
+h2{font-size:1.8rem;margin:4rem 0 1.2rem}
 p{max-width:38rem}
-.name{font-weight:900}
+.name{font-weight:700}
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;padding:2rem 0}
-.btn{display:inline-block;background:var(--yellow);color:#000;border:var(--edge);box-shadow:-5px 5px 0 #000;padding:.7rem 1.5rem;font-weight:700;text-decoration:none;cursor:pointer;margin:1.4rem 0 0 .9rem;transition:transform .1s,box-shadow .1s}
-.btn:hover{transform:translate(-2px,2px);box-shadow:-3px 3px 0 #000}
-.btn:active{transform:translate(-5px,5px);box-shadow:none}
-.file{position:relative;background:var(--blue);border:var(--edge);box-shadow:-10px 10px 0 #000;padding:1.5rem 1.5rem 6.5rem}
+header,footer,.file,dl div,ol li,.box{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:var(--edge);box-shadow:var(--shadow);border-radius:22px}
+header{margin-top:1rem;width:calc(100% - 2rem);padding-block:1rem}
+.btn{display:inline-block;background:linear-gradient(180deg,#5366e6,var(--accent));color:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:0 8px 20px rgba(51,70,201,.35),inset 0 1px 0 rgba(255,255,255,.4);border-radius:999px;padding:.7rem 1.6rem;font-weight:700;text-decoration:none;cursor:pointer;margin:1.4rem 0 0 .5rem}
+.file{position:relative;padding:1.5rem 1.5rem 6.5rem}
 .file ul{list-style:none;padding:0}
-.file li{background:var(--card);border:2px solid #000;padding:.4rem .8rem;margin-top:.6rem}
-.file li::before{content:"\2713";font-weight:900;margin-inline-end:.6rem}
-.stamp{position:absolute;left:1.2rem;bottom:.8rem;background:var(--pink);border:var(--edge);border-radius:50%;width:5.5rem;height:5.5rem;display:grid;place-items:center;font-weight:900;font-size:1.3rem;transform:rotate(-14deg)}
-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1.5rem}
-dl div{border:var(--edge);box-shadow:-6px 6px 0 #000;padding:1.3rem;background:var(--card)}
-dl div:nth-child(1){background:var(--blue)}
-dl div:nth-child(2){background:var(--green)}
-dl div:nth-child(3){background:var(--pink)}
-dl div:nth-child(4){background:var(--yellow)}
-dt{font-size:1.35rem;margin-bottom:.5rem}
-ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1.5rem;counter-reset:s}
-ol li{counter-increment:s;background:var(--card);border:var(--edge);padding:1rem}
-ol li::before{content:counter(s);display:block;font-weight:900;font-size:2.2rem}
-.box{background:var(--card);border:var(--edge);box-shadow:-8px 8px 0 #000;padding:1.5rem}
+.file li{background:rgba(255,255,255,.6);border-radius:12px;padding:.45rem .9rem;margin-top:.6rem}
+.file li::before{content:"\2713";color:var(--accent);font-weight:700;margin-inline-end:.6rem}
+.stamp{position:absolute;left:1.2rem;bottom:.8rem;border:4px double var(--accent);color:var(--accent);border-radius:50%;width:5.5rem;height:5.5rem;display:grid;place-items:center;font-weight:700;font-size:1.3rem;transform:rotate(-14deg)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1.3rem}
+dl div{padding:1.4rem}
+dt{font-size:1.3rem;margin-bottom:.4rem}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1.3rem;counter-reset:s}
+ol li{counter-increment:s;padding:1.2rem}
+ol li::before{content:counter(s);display:block;font-weight:700;font-size:2rem;color:var(--accent)}
+.box{padding:1.6rem}
 label{display:block;margin-top:.8rem;font-weight:700}
-input,textarea{width:100%;padding:.6rem;font:inherit;background:var(--bg);color:#000;border:var(--edge);border-radius:0}
-:focus-visible{outline:4px solid #1746ff;outline-offset:3px}
-footer{font-size:.95rem;border-top:var(--edge);margin-top:4rem}
+input,textarea{width:100%;padding:.65rem .9rem;font:inherit;color:var(--ink);background:rgba(255,255,255,.75);border:1px solid #8a97c4;border-radius:12px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+footer{font-size:.95rem;margin-block:4rem 1rem;width:calc(100% - 2rem)}
 @media(max-width:48rem){.hero{grid-template-columns:1fr;gap:2rem}}
 </style>
 </head>
